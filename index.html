@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal Aplikasi</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    body {
+      min-height: 100dvh;
+      display: flex;
+      justify-content: center;
+      background: #f4f4f5;
+      color: #18181b;
+      padding: 40px 16px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 460px;
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #e4e4e7;
+      color: #3f3f46;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: 1.4rem;
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      font-size: 0.92rem;
+      color: #52525b;
+      margin-bottom: 28px;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      text-decoration: none;
+      background: #ffffff;
+      color: #18181b;
+      border: 1px solid #e4e4e7;
+      padding: 16px 20px;
+      border-radius: 14px;
+      font-weight: 600;
+      font-size: 0.98rem;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+      transition: all 0.15s ease;
+    }
+
+    .btn:hover {
+      background: #18181b;
+      color: #ffffff;
+      border-color: #18181b;
+      transform: translateY(-2px);
+    }
+
+    .btn span.arrow {
+      font-size: 1.1rem;
+      opacity: 0.6;
+    }
+
+    .btn:hover span.arrow {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="badge">PORTAL LAYANAN</div>
+    <h1>Daftar Aplikasi</h1>
+    <p class="subtitle">Pilih aplikasi atau tautan yang ingin dibuka di bawah ini.</p>
+
+    <nav class="links">
+      <!-- TOMBOL 1: Link Apps Script kamu -->
+      <a class="btn" href="https://script.google.com/macros/s/AKfycbx355ajT4Ilq-dp4QYg_BfDtCGoejjgQLTfFTKH23ZIEMmDt0ynnYUKpc3myBXBdYsq/exec" target="_blank" rel="noopener noreferrer">
+        <span>Aplikasi Utama</span>
+        <span class="arrow">→</span>
+      </a>
+
+      <!-- TOMBOL 2: Ganti href="..." dengan link aplikasi ke-2 -->
+      <a class="btn" href="https://script.google.com/macros/s/GANTI_DENGAN_LINK_APLIKASI_2/exec" target="_blank" rel="noopener noreferrer">
+        <span>Aplikasi Kedua</span>
+        <span class="arrow">→</span>
+      </a>
+
+      <!-- TOMBOL 3: Ganti href="..." dengan link Google Form / Sheets / lainnya -->
+      <a class="btn" href="https://docs.google.com" target="_blank" rel="noopener noreferrer">
+        <span>Formulir / Dokumen Pendukung</span>
+        <span class="arrow">→</span>
+      </a>
+    </nav>
+  </main>
+</body>
+</html>
