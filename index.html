@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portal Aplikasi</title>
+  <title>Portal Layanan</title>
   <style>
     * {
       box-sizing: border-box;
@@ -23,30 +23,19 @@
 
     .container {
       width: 100%;
-      max-width: 460px;
+      max-width: 480px;
       text-align: center;
     }
 
-    .badge {
-      display: inline-block;
-      background: #e4e4e7;
-      color: #3f3f46;
-      font-size: 0.78rem;
-      font-weight: 600;
-      padding: 4px 12px;
-      border-radius: 999px;
-      margin-bottom: 12px;
-    }
-
     h1 {
-      font-size: 1.4rem;
+      font-size: 1.45rem;
       margin-bottom: 6px;
     }
 
     .subtitle {
       font-size: 0.92rem;
       color: #52525b;
-      margin-bottom: 28px;
+      margin-bottom: 24px;
     }
 
     .links {
@@ -66,7 +55,7 @@
       padding: 16px 20px;
       border-radius: 14px;
       font-weight: 600;
-      font-size: 0.98rem;
+      font-size: 0.96rem;
       box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
       transition: all 0.15s ease;
     }
@@ -78,39 +67,36 @@
       transform: translateY(-2px);
     }
 
-    .btn span.arrow {
-      font-size: 1.1rem;
-      opacity: 0.6;
-    }
-
-    .btn:hover span.arrow {
-      opacity: 1;
+    .btn-disabled {
+      opacity: 0.65;
     }
   </style>
 </head>
 <body>
   <main class="container">
-    <div class="badge">PORTAL LAYANAN</div>
-    <h1>Daftar Aplikasi</h1>
-    <p class="subtitle">Pilih aplikasi atau tautan yang ingin dibuka di bawah ini.</p>
+    <h1>Portal Layanan</h1>
+    <p class="subtitle">Pilih layanan atau aplikasi di bawah ini.</p>
 
     <nav class="links">
-      <!-- TOMBOL 1: Link Apps Script kamu -->
       <a class="btn" href="https://script.google.com/macros/s/AKfycbx355ajT4Ilq-dp4QYg_BfDtCGoejjgQLTfFTKH23ZIEMmDt0ynnYUKpc3myBXBdYsq/exec" target="_blank" rel="noopener noreferrer">
-        <span>Aplikasi Utama</span>
-        <span class="arrow">→</span>
+        <span>FORM SPJ PERJADIN</span>
+        <span>→</span>
       </a>
 
-      <!-- TOMBOL 2: Ganti href="..." dengan link aplikasi ke-2 -->
-      <a class="btn" href="https://script.google.com/macros/s/GANTI_DENGAN_LINK_APLIKASI_2/exec" target="_blank" rel="noopener noreferrer">
-        <span>Aplikasi Kedua</span>
-        <span class="arrow">→</span>
+      <a class="btn" href="https://share.gemini.google/w8jQUipk38Ou" target="_blank" rel="noopener noreferrer">
+        <span>NOTA HASIL PENGUJIAN</span>
+        <span>→</span>
       </a>
 
-      <!-- TOMBOL 3: Ganti href="..." dengan link Google Form / Sheets / lainnya -->
-      <a class="btn" href="https://docs.google.com" target="_blank" rel="noopener noreferrer">
-        <span>Formulir / Dokumen Pendukung</span>
-        <span class="arrow">→</span>
+      <a class="btn" href="https://script.google.com/macros/s/AKfycbzah4dnSjVk71JMDeDmk9NIjHd0YeaOc8RyV7XBaH79EKFy1tHttQmjHk0CVkKwWfXc/exec" target="_blank" rel="noopener noreferrer">
+        <span>REKAPITULASI PERJADIN</span>
+        <span>→</span>
+      </a>
+
+      <!-- Ganti ISI_LINK_REKAM_SPM_SP2D dengan URL asli REKAM SPM/SP2D jika sudah ada -->
+      <a class="btn btn-disabled" href="ISI_LINK_REKAM_SPM_SP2D" target="_blank" rel="noopener noreferrer">
+        <span>REKAM SPM/SP2D</span>
+        <span>→</span>
       </a>
     </nav>
   </main>
